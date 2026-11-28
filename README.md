@@ -109,6 +109,9 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [muse-maestro](https://github.com/dirtysouthalpha/muse-maestro) - Seven native Muse Code plugins that add a safety floor to unattended (`--yolo`) sessions: guardrails against destructive commands, proof-before-done checks, a context-window watch, session memory, secret hygiene, and token/cost telemetry; fail-open by design and verified against Muse Code 1.3.0.<br>
   <img src="https://img.shields.io/github/last-commit/dirtysouthalpha/muse-maestro?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/dirtysouthalpha/muse-maestro?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/dirtysouthalpha/muse-maestro?style=flat-square" alt="GitHub stars">
 
+- [Muse Coding Kit](https://github.com/manijx/musescod) - Indonesian-language rules, skills and eval kit for Muse Code: a standing agent constitution plus six ready skills (reproduce, build, integrate, review, deliver, browser-session) and 14 graded eval tasks that push the agent to reproduce and prove results instead of guessing; installs with `muse skills install`.<br>
+  <img src="https://img.shields.io/github/last-commit/manijx/musescod?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/manijx/musescod?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/manijx/musescod?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
