@@ -385,6 +385,9 @@ Status lines, session activity indicators, usage views, and other tools that mak
 - [meta-benchmark](https://github.com/danphillips-cloud/meta-benchmark) - Local latency benchmark for Muse Code that records every model call and shows model time, local overhead, and tokens for each run on a local results page: the gap between per-call wire time and total run time is the local overhead. Supports single runs on a Muse subscription and repeat compare modes across Muse and Claude Code configurations.<br>
   <img src="https://img.shields.io/github/last-commit/danphillips-cloud/meta-benchmark?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/danphillips-cloud/meta-benchmark?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/danphillips-cloud/meta-benchmark?style=flat-square" alt="GitHub stars">
 
+- [context-tui](https://github.com/alfredzero/context-tui) - One-command visual `/usage` for Muse Code over `@muse-code/sdk`: shows context-window pressure, session totals, subscription windows, and everything the next prompt will inject (skills, hooks, plugins, MCP servers, preamble files).<br>
+  <img src="https://img.shields.io/github/last-commit/alfredzero/context-tui?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/alfredzero/context-tui?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/alfredzero/context-tui?style=flat-square" alt="GitHub stars">
+
 ### Session Management & Migration
 
 Tools for finding, inspecting, organizing, and moving coding-agent sessions.
