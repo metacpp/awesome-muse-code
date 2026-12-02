@@ -112,6 +112,9 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [Muse Coding Kit](https://github.com/manijx/musescod) - Indonesian-language rules, skills and eval kit for Muse Code: a standing agent constitution plus six ready skills (reproduce, build, integrate, review, deliver, browser-session) and 14 graded eval tasks that push the agent to reproduce and prove results instead of guessing; installs with `muse skills install`.<br>
   <img src="https://img.shields.io/github/last-commit/manijx/musescod?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/manijx/musescod?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/manijx/musescod?style=flat-square" alt="GitHub stars">
 
+- [OpenTag plugins](https://github.com/mar3co/opentag-plugins) - Plugin that connects Muse Code to OpenTag: messages with contacts' assistants and the Claude Code and Codex sessions on paired Macs, through a `.muse-plugin/` manifest and a skill installed from the repo's marketplace. The Muse Code plugin carries the skill only, so the OpenTag MCP endpoint is added to Muse settings by hand (plugin MCP servers cannot use OAuth).<br>
+  <img src="https://img.shields.io/github/last-commit/mar3co/opentag-plugins?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mar3co/opentag-plugins?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mar3co/opentag-plugins?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
