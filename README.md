@@ -115,6 +115,9 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [OpenTag plugins](https://github.com/mar3co/opentag-plugins) - Plugin that connects Muse Code to OpenTag: messages with contacts' assistants and the Claude Code and Codex sessions on paired Macs, through a `.muse-plugin/` manifest and a skill installed from the repo's marketplace. The Muse Code plugin carries the skill only, so the OpenTag MCP endpoint is added to Muse settings by hand (plugin MCP servers cannot use OAuth).<br>
   <img src="https://img.shields.io/github/last-commit/mar3co/opentag-plugins?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mar3co/opentag-plugins?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mar3co/opentag-plugins?style=flat-square" alt="GitHub stars">
 
+- [taskrock](https://github.com/tailrocks/taskrock-plugins) - Plugin for Muse Code (also Claude Code, Codex, Grok Build and Antigravity) that plans work as GitHub initiatives, epics and tasks, builds one planned issue through to its pull request, and drives a whole initiative through review and merge; five skills plus a `taskrock` CLI, installed from the repo's marketplace with `muse plugins marketplace add`.<br>
+  <img src="https://img.shields.io/github/last-commit/tailrocks/taskrock-plugins?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/tailrocks/taskrock-plugins?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/tailrocks/taskrock-plugins?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
