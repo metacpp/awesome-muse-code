@@ -173,6 +173,9 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 - [muse-squad](https://github.com/tenantegroup/muse-squad) - Named squad members, slash commands, and a self-hosted MCP server for Muse Code: one TOML file defines providers and squad members, every generation or review call is scoped to a named member, and nothing is marked done until a verification gate passes.<br>
   <img src="https://img.shields.io/github/last-commit/tenantegroup/muse-squad?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/stars/tenantegroup/muse-squad?style=flat-square" alt="GitHub stars">
 
+- [mc-base](https://github.com/zylimit/mc-base) - Cross-platform distribution of the cc-base agent scaffold for Muse Code via zero-copy symlinks: rules, hooks, skills, and subagents install into a project without copying files, with a transactional installer CLI for Windows, WSL, Linux, and macOS.<br>
+  <img src="https://img.shields.io/github/last-commit/zylimit/mc-base?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/stars/zylimit/mc-base?style=flat-square" alt="GitHub stars">
+
 ## Clients & Editor Integrations
 
 Desktop and web clients, editor extensions, ACP adapters, and other interfaces for working with Muse Code outside its default experience.
@@ -324,6 +327,9 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 
 - [MuseCodeIcon](https://github.com/yourbossdonpely/musecodeicon) - Free, MIT-licensed desktop GUI for Meta's Muse Code CLI: agentic coding threads, approvals, inline diffs and usage meters in a Tauri window on Windows, macOS and Linux, driving the official `muse` CLI via `muse serve`, with scheduled prompts, skill routing, an MCP manager, review passes and rollback.<br>
   <img src="https://img.shields.io/github/last-commit/yourbossdonpely/musecodeicon?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/yourbossdonpely/musecodeicon?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/yourbossdonpely/musecodeicon?style=flat-square" alt="GitHub stars">
+
+- [qq-muse-bridge](https://github.com/unable-byte/qq-muse-bridge) - QQ official-bot bridge that wakes a Muse Code session from QQ messages: a WebSocket gateway queues messages locally, hooks wake the session to reply, and a patrol script restarts the gateway on failure.<br>
+  <img src="https://img.shields.io/github/last-commit/unable-byte/qq-muse-bridge?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/unable-byte/qq-muse-bridge?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/unable-byte/qq-muse-bridge?style=flat-square" alt="GitHub stars">
 
 ## SDK & Muse Session Protocol
 
