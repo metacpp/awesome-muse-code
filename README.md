@@ -134,6 +134,9 @@ Model Context Protocol servers with documented Muse Code setup or a particularly
 - [Ori for Muse](https://github.com/orgenix-ai/ori-for-muse) - MCP server implementation that hands an app idea from Muse Code to Ori, Orgenix's hosted app-building service: the `start_app_with_ori` tool returns a one-time link that opens Ori with the idea loaded, and the `app_status` tool lists app stage and pending actions after signing in once with `muse mcp login ori`. Built for the Meta Global AI Developer Hackathon; the repo states the hosted endpoint opens on November 1, 2026.<br>
   <img src="https://img.shields.io/github/last-commit/orgenix-ai/ori-for-muse?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/orgenix-ai/ori-for-muse?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/orgenix-ai/ori-for-muse?style=flat-square" alt="GitHub stars">
 
+- [muse-mcp](https://github.com/gustavomunix/muse-mcp) - MCP server (stdio) that lets OpenCode and Claude Code delegate work to the Muse Code CLI via `muse exec`: one-shot turns, session resume, status, and session export, reusing the CLI's own login, model routing, and sandbox instead of API keys.<br>
+  <img src="https://img.shields.io/github/last-commit/gustavomunix/muse-mcp?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/gustavomunix/muse-mcp?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/gustavomunix/muse-mcp?style=flat-square" alt="GitHub stars">
+
 ## Agents & Workflows
 
 Agent configurations, orchestration patterns, reusable workflows, and task-specific setups that are tested with Muse Code.
@@ -175,6 +178,9 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 
 - [mc-base](https://github.com/zylimit/mc-base) - Cross-platform distribution of the cc-base agent scaffold for Muse Code via zero-copy symlinks: rules, hooks, skills, and subagents install into a project without copying files, with a transactional installer CLI for Windows, WSL, Linux, and macOS.<br>
   <img src="https://img.shields.io/github/last-commit/zylimit/mc-base?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/stars/zylimit/mc-base?style=flat-square" alt="GitHub stars">
+
+- [muse-skills](https://github.com/gustavomunix/muse-skills) - Two skills for delegating code work to Muse Code via `muse exec` from any coding agent: a lean single-task delegation skill and a full orchestration skill that plans a multi-item job and runs Muse agents in parallel disposable worktrees with suite gates and review loops. Companion to the author's `muse-mcp` execution server.<br>
+  <img src="https://img.shields.io/github/last-commit/gustavomunix/muse-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/gustavomunix/muse-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/gustavomunix/muse-skills?style=flat-square" alt="GitHub stars">
 
 ## Clients & Editor Integrations
 
