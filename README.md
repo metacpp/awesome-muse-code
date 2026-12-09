@@ -182,6 +182,9 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 - [muse-skills](https://github.com/gustavomunix/muse-skills) - Two skills for delegating code work to Muse Code via `muse exec` from any coding agent: a lean single-task delegation skill and a full orchestration skill that plans a multi-item job and runs Muse agents in parallel disposable worktrees with suite gates and review loops. Companion to the author's `muse-mcp` execution server.<br>
   <img src="https://img.shields.io/github/last-commit/gustavomunix/muse-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/gustavomunix/muse-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/gustavomunix/muse-skills?style=flat-square" alt="GitHub stars">
 
+- [congestion-control](https://github.com/m15079hn/congestion-control) - Muse skill for keeping parallel agent workloads from overwhelming their host: signal-based congestion detection (levels 0-3), level-linked concurrency caps, and surge discipline with a local stop flag, plus a reference implementation and a replay backtest of the incident that motivated it. The SKILL.md format is shared with Claude Code and other agent runtimes.<br>
+  <img src="https://img.shields.io/github/last-commit/m15079hn/congestion-control?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/m15079hn/congestion-control?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/m15079hn/congestion-control?style=flat-square" alt="GitHub stars">
+
 ## Clients & Editor Integrations
 
 Desktop and web clients, editor extensions, ACP adapters, and other interfaces for working with Muse Code outside its default experience.
