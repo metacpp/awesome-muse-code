@@ -438,6 +438,9 @@ Sandbox runners, permission and policy tools, audit utilities, and secure deploy
 - [Muse Code Sandbox Kit](https://github.com/shelajev/muse-code-sbx-kit) - Docker Sandbox kit for running the official Muse binary in an isolated environment with a restricted network policy and persistent credentials and sessions.<br>
   <img src="https://img.shields.io/github/last-commit/shelajev/muse-code-sbx-kit?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/shelajev/muse-code-sbx-kit?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/shelajev/muse-code-sbx-kit?style=flat-square" alt="GitHub stars">
 
+- [muse-ledger](https://github.com/curfew-marathon/muse-ledger) - Checks Muse Code session logs against a least-privilege policy and seals a signed, replayable proof bundle (hash chain plus Ed25519 signature) that anyone can verify offline; can also record a live session through `@muse-code/sdk` with the policy enforced on approvals as they arrive.<br>
+  <img src="https://img.shields.io/github/last-commit/curfew-marathon/muse-ledger?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/curfew-marathon/muse-ledger?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/curfew-marathon/muse-ledger?style=flat-square" alt="GitHub stars">
+
 ### Packaging & Distribution
 
 Distribution packages and installers that make Muse Code available on more platforms.
@@ -482,6 +485,9 @@ High-quality walkthroughs, reference projects, videos, articles, and starter kit
   <img src="https://img.shields.io/github/last-commit/meta-models/legal-agent-workshop?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/meta-models/legal-agent-workshop?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/meta-models/legal-agent-workshop?style=flat-square" alt="GitHub stars">
 
 - [Build 3D models with Muse Code](https://dev.meta.ai/resources/blog/build-3d-models-with-muse-code) - Official Meta blog post on Muse Code's built-in 3D model generation: text or image prompts become textured GLB meshes for games, 3D printing, or scene visualization, within the subscription allowance.
+
+- [Everything Muse](https://github.com/iamaanahmad/everything-muse) - Source-backed community guide to Muse and the tools around it, including Muse Code CLI setup, the Meta Model API, connectors and MCP servers, the Chrome extension, and the Personal Agent Protocol (Poppy), with copy-paste prompts and code examples.<br>
+  <img src="https://img.shields.io/github/last-commit/iamaanahmad/everything-muse?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/iamaanahmad/everything-muse?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/iamaanahmad/everything-muse?style=flat-square" alt="GitHub stars">
 
 ## Contributing
 
