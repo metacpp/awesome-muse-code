@@ -185,6 +185,9 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 - [congestion-control](https://github.com/m15079hn/congestion-control) - Muse skill for keeping parallel agent workloads from overwhelming their host: signal-based congestion detection (levels 0-3), level-linked concurrency caps, and surge discipline with a local stop flag, plus a reference implementation and a replay backtest of the incident that motivated it. The SKILL.md format is shared with Claude Code and other agent runtimes.<br>
   <img src="https://img.shields.io/github/last-commit/m15079hn/congestion-control?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/m15079hn/congestion-control?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/m15079hn/congestion-control?style=flat-square" alt="GitHub stars">
 
+- [vibesmith](https://github.com/ozanilbey/vibesmith) - Product-question scaffolder for coding agents with a dedicated Muse Code adapter (`--agent muse` / `@vibesmith/muse`): it asks the product questions an agent would otherwise guess, then writes the answers into `AGENTS.md`, `.muse/hooks.json` hook scripts, and `.agents/skills/`, with rules deciding and hooks enforcing. Also targets Claude Code, Codex, Grok Build, and Gemini CLI from the same command.<br>
+  <img src="https://img.shields.io/github/last-commit/ozanilbey/vibesmith?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/ozanilbey/vibesmith?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/ozanilbey/vibesmith?style=flat-square" alt="GitHub stars">
+
 ## Clients & Editor Integrations
 
 Desktop and web clients, editor extensions, ACP adapters, and other interfaces for working with Muse Code outside its default experience.
