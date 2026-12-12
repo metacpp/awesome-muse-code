@@ -343,6 +343,9 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 - [qq-muse-bridge](https://github.com/unable-byte/qq-muse-bridge) - QQ official-bot bridge that wakes a Muse Code session from QQ messages: a WebSocket gateway queues messages locally, hooks wake the session to reply, and a patrol script restarts the gateway on failure.<br>
   <img src="https://img.shields.io/github/last-commit/unable-byte/qq-muse-bridge?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/unable-byte/qq-muse-bridge?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/unable-byte/qq-muse-bridge?style=flat-square" alt="GitHub stars">
 
+- [Muse-Code-Teams](https://github.com/zfzfg/Muse-code-Teams) - Desktop app (Tauri, Debian package) for launching, steering, and monitoring Muse agents: shows teams, agent activity, questions, and approvals, and exposes a local MCP server so clients like Claude Code can control individual agents or delegate a whole task to a Muse orchestrator. Requires the `muse` CLI on the same machine; interface in German.<br>
+  <img src="https://img.shields.io/github/last-commit/zfzfg/Muse-code-Teams?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/zfzfg/Muse-code-Teams?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/zfzfg/Muse-code-Teams?style=flat-square" alt="GitHub stars">
+
 ## SDK & Muse Session Protocol
 
 Libraries, protocol tooling, client examples, and integrations built on the [Muse Code SDK](https://github.com/meta-models/muse-code-sdk) or Muse Session Protocol (MSP).
