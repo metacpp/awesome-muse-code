@@ -418,6 +418,9 @@ Status lines, session activity indicators, usage views, and other tools that mak
 - [context-tui](https://github.com/alfredzero/context-tui) - One-command visual `/usage` for Muse Code over `@muse-code/sdk`: shows context-window pressure, session totals, subscription windows, and everything the next prompt will inject (skills, hooks, plugins, MCP servers, preamble files).<br>
   <img src="https://img.shields.io/github/last-commit/alfredzero/context-tui?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/alfredzero/context-tui?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/alfredzero/context-tui?style=flat-square" alt="GitHub stars">
 
+- [zoth-autobot](https://github.com/1nc0gn30/zoth-autobot) - Context-window governor that tails Muse Code session logs (`~/.local/share/muse/sessions/.../session.jsonl`) alongside Antigravity and Hermes, then decides when to use, evolve, or withhold a per-project bot; ships a local control surface with Prometheus metrics and a stdio MCP server, zero third-party dependencies.<br>
+  <img src="https://img.shields.io/github/last-commit/1nc0gn30/zoth-autobot?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/1nc0gn30/zoth-autobot?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/1nc0gn30/zoth-autobot?style=flat-square" alt="GitHub stars">
+
 ### Session Management & Migration
 
 Tools for finding, inspecting, organizing, and moving coding-agent sessions.
