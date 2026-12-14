@@ -498,6 +498,8 @@ High-quality walkthroughs, reference projects, videos, articles, and starter kit
 - [Everything Muse](https://github.com/iamaanahmad/everything-muse) - Source-backed community guide to Muse and the tools around it, including Muse Code CLI setup, the Meta Model API, connectors and MCP servers, the Chrome extension, and the Personal Agent Protocol (Poppy), with copy-paste prompts and code examples.<br>
   <img src="https://img.shields.io/github/last-commit/iamaanahmad/everything-muse?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/iamaanahmad/everything-muse?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/iamaanahmad/everything-muse?style=flat-square" alt="GitHub stars">
 
+- [Muse Ember for code review: more bugs found at a lower cost](https://kodus.io/en/muse-ember-code-review/) - Kodus benchmarked Muse Ember 1.1 (the high-volume subagent model available in Muse Code) on 30 real PRs with 245 confirmed bugs: it ranked third of 16 models by F2, found 103 bugs in Balanced mode at $0.064 per review ($0.019 per bug found), with 56.3% comment precision as the main limitation.
+
 ## Contributing
 
 Pull requests are welcome. A good addition should be directly useful to Muse Code users, publicly accessible, clearly documented, and placed in the most specific category that fits.
