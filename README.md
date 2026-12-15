@@ -118,6 +118,9 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [taskrock](https://github.com/tailrocks/taskrock-plugins) - Plugin for Muse Code (also Claude Code, Codex, Grok Build and Antigravity) that plans work as GitHub initiatives, epics and tasks, builds one planned issue through to its pull request, and drives a whole initiative through review and merge; five skills plus a `taskrock` CLI, installed from the repo's marketplace with `muse plugins marketplace add`.<br>
   <img src="https://img.shields.io/github/last-commit/tailrocks/taskrock-plugins?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/tailrocks/taskrock-plugins?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/tailrocks/taskrock-plugins?style=flat-square" alt="GitHub stars">
 
+- [meta-wearables-webapp](https://github.com/meta/meta-wearables-webapp) - Official Meta AI toolkit for building web apps for Meta Ray-Ban Display glasses, installable in Muse Code from its plugin marketplace (`muse plugins marketplace add meta-wearables https://github.com/meta/meta-wearables-webapp`), with a companion game plugin and a shared Wearables MCP server for current Web Apps docs. Also ships plugins for Claude Code, Codex, and Cursor.<br>
+  <img src="https://img.shields.io/github/last-commit/meta/meta-wearables-webapp?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/stars/meta/meta-wearables-webapp?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
@@ -345,6 +348,9 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 
 - [Muse-Code-Teams](https://github.com/zfzfg/Muse-code-Teams) - Desktop app (Tauri, Debian package) for launching, steering, and monitoring Muse agents: shows teams, agent activity, questions, and approvals, and exposes a local MCP server so clients like Claude Code can control individual agents or delegate a whole task to a Muse orchestrator. Requires the `muse` CLI on the same machine; interface in German.<br>
   <img src="https://img.shields.io/github/last-commit/zfzfg/Muse-code-Teams?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/zfzfg/Muse-code-Teams?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/zfzfg/Muse-code-Teams?style=flat-square" alt="GitHub stars">
+
+- [hermes-acp-providers](https://github.com/Franzferdinan51/hermes-acp-providers) - Hermes Desktop plugin that manages Agent Client Protocol (ACP) coding-agent CLIs as Hermes model providers, generating and installing provider plugins that drive each CLI's own ACP entry point under its existing subscription login. Ships a Muse Code preset and example provider (`muse acp`, model `muse-ember-1.1`) alongside Gemini CLI, OpenCode, Grok, and Copilot CLI.<br>
+  <img src="https://img.shields.io/github/last-commit/Franzferdinan51/hermes-acp-providers?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/Franzferdinan51/hermes-acp-providers?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/Franzferdinan51/hermes-acp-providers?style=flat-square" alt="GitHub stars">
 
 ## SDK & Muse Session Protocol
 
