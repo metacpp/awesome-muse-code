@@ -506,6 +506,9 @@ High-quality walkthroughs, reference projects, videos, articles, and starter kit
 
 - [Muse Ember for code review: more bugs found at a lower cost](https://kodus.io/en/muse-ember-code-review/) - Kodus benchmarked Muse Ember 1.1 (the high-volume subagent model available in Muse Code) on 30 real PRs with 245 confirmed bugs: it ranked third of 16 models by F2, found 103 bugs in Balanced mode at $0.064 per review ($0.019 per bug found), with 56.3% comment precision as the main limitation.
 
+- [vulcanbench-muse-ember11-traces](https://github.com/morganlinton/vulcanbench-muse-ember11-traces) - Redacted Muse Code session traces from 115 runs of Muse Ember 1.1 on VulcanBench Frontier v4 (23 hard coding tasks, five effort levels): per-call tokens and timing, tool calls, and session outcomes without task content, with canary markers asking that the data stay out of training corpora.<br>
+  <img src="https://img.shields.io/github/last-commit/morganlinton/vulcanbench-muse-ember11-traces?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/stars/morganlinton/vulcanbench-muse-ember11-traces?style=flat-square" alt="GitHub stars">
+
 ## Contributing
 
 Pull requests are welcome. A good addition should be directly useful to Muse Code users, publicly accessible, clearly documented, and placed in the most specific category that fits.
