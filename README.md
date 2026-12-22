@@ -124,6 +124,9 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [kru for Muse Code](https://github.com/salasjustin/kru-muse) - Muse Code plugin generated from the upstream kru Claude Code plugin by a build script, shipping 127 skills, 41 specialist seats as Agent Definitions, and hooks; installs with `muse plugins install` and needs `muse plugins approve kru` before its seats and hooks are trusted.<br>
   <img src="https://img.shields.io/github/last-commit/salasjustin/kru-muse?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/salasjustin/kru-muse?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/salasjustin/kru-muse?style=flat-square" alt="GitHub stars">
 
+- [delegation-skills](https://github.com/mbilalbenli/delegation-skills) - Delegation plugins that hand bounded tasks to other coding agents as monitored background workers; the `dlg-muse` package ships a native Muse plugin manifest (installable from its marketplace in Muse Code) and drives an installed, authenticated Muse Code with model/effort selection, resume, stop, and validation, handling no credentials of its own. Sibling packages delegate to Antigravity, Codex, OpenCode, and Claude Code.<br>
+  <img src="https://img.shields.io/github/last-commit/mbilalbenli/delegation-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mbilalbenli/delegation-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mbilalbenli/delegation-skills?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
