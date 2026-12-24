@@ -127,6 +127,9 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [delegation-skills](https://github.com/mbilalbenli/delegation-skills) - Delegation plugins that hand bounded tasks to other coding agents as monitored background workers; the `dlg-muse` package ships a native Muse plugin manifest (installable from its marketplace in Muse Code) and drives an installed, authenticated Muse Code with model/effort selection, resume, stop, and validation, handling no credentials of its own. Sibling packages delegate to Antigravity, Codex, OpenCode, and Claude Code.<br>
   <img src="https://img.shields.io/github/last-commit/mbilalbenli/delegation-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mbilalbenli/delegation-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mbilalbenli/delegation-skills?style=flat-square" alt="GitHub stars">
 
+- [testing-skills](https://github.com/mbilalbenli/testing-skills) - Four agent skills for running the right tests once (test impact analysis, lean test runs, E2E rules, and a safe local launcher), installable in Muse Code from its own plugin marketplace (`muse plugins install testing@testing-skills`); also targets Claude Code, Codex, OpenCode, and Antigravity.<br>
+  <img src="https://img.shields.io/github/last-commit/mbilalbenli/testing-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mbilalbenli/testing-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mbilalbenli/testing-skills?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
@@ -196,6 +199,12 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 
 - [vibesmith](https://github.com/ozanilbey/vibesmith) - Product-question scaffolder for coding agents with a dedicated Muse Code adapter (`--agent muse` / `@vibesmith/muse`): it asks the product questions an agent would otherwise guess, then writes the answers into `AGENTS.md`, `.muse/hooks.json` hook scripts, and `.agents/skills/`, with rules deciding and hooks enforcing. Also targets Claude Code, Codex, Grok Build, and Gemini CLI from the same command.<br>
   <img src="https://img.shields.io/github/last-commit/ozanilbey/vibesmith?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/ozanilbey/vibesmith?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/ozanilbey/vibesmith?style=flat-square" alt="GitHub stars">
+
+- [APM](https://github.com/Frees0u1/apm) - Open-source orchestrator that takes GitHub issues to merged PRs through plan/code/test/review/verify stages with quality gates, running in Paseo; its Muse provider compiles role policies to `muse exec` sandbox flags and approval postures and reads subscription quota via `muse usage --json`. Also supports Claude Code, Codex, CodeBuddy, Antigravity, and OpenCode.<br>
+  <img src="https://img.shields.io/github/last-commit/Frees0u1/apm?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/Frees0u1/apm?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/Frees0u1/apm?style=flat-square" alt="GitHub stars">
+
+- [Legatus](https://github.com/piyushbodaa/legatus) - Rust CLI orchestrator that splits one order across installed coding-agent CLIs and returns one report, with a first-class Muse Code driver parsing `muse exec --json` MSP NDJSON events; also drives Claude Code, Codex, Grok Build, Antigravity, and Hermes Agent.<br>
+  <img src="https://img.shields.io/github/last-commit/piyushbodaa/legatus?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/piyushbodaa/legatus?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/piyushbodaa/legatus?style=flat-square" alt="GitHub stars">
 
 ## Clients & Editor Integrations
 
@@ -357,6 +366,9 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 
 - [hermes-acp-providers](https://github.com/Franzferdinan51/hermes-acp-providers) - Hermes Desktop plugin that manages Agent Client Protocol (ACP) coding-agent CLIs as Hermes model providers, generating and installing provider plugins that drive each CLI's own ACP entry point under its existing subscription login. Ships a Muse Code preset and example provider (`muse acp`, model `muse-ember-1.1`) alongside Gemini CLI, OpenCode, Grok, and Copilot CLI.<br>
   <img src="https://img.shields.io/github/last-commit/Franzferdinan51/hermes-acp-providers?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/Franzferdinan51/hermes-acp-providers?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/Franzferdinan51/hermes-acp-providers?style=flat-square" alt="GitHub stars">
+
+- [dsh-agent-delegation](https://github.com/lanbohello163/dsh-agent-delegation) - DeepSeek Harness plugin with a full Muse Code chat page built on the official `@muse-code/sdk` (Muse Session Protocol over `muse serve`): multi-turn sessions with resume, streaming tool cards, approval cards from Muse's available choices, and subscription quota via `readUsage()`, plus a one-shot `muse_delegate` tool; verified on Windows, reusing the local `muse login`.<br>
+  <img src="https://img.shields.io/github/last-commit/lanbohello163/dsh-agent-delegation?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/lanbohello163/dsh-agent-delegation?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/lanbohello163/dsh-agent-delegation?style=flat-square" alt="GitHub stars">
 
 ## SDK & Muse Session Protocol
 
