@@ -149,6 +149,9 @@ Model Context Protocol servers with documented Muse Code setup or a particularly
 - [muse-mcp](https://github.com/gustavomunix/muse-mcp) - MCP server (stdio) that lets OpenCode and Claude Code delegate work to the Muse Code CLI via `muse exec`: one-shot turns, session resume, status, and session export, reusing the CLI's own login, model routing, and sandbox instead of API keys.<br>
   <img src="https://img.shields.io/github/last-commit/gustavomunix/muse-mcp?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/gustavomunix/muse-mcp?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/gustavomunix/muse-mcp?style=flat-square" alt="GitHub stars">
 
+- [muse-memory](https://github.com/ojungo69/muse-memory) - Single-binary Rust companion and stdio MCP server for Meta Muse native Markdown memories (`MEMORY.md`, `memory/bank/`, `memory/people/`, daily logs): read-only multilingual hybrid search (dual SQLite FTS5 + statically linked ONNX), two-stage citation reads, 6-category `mboost doctor` health audit, freshness linting, and default-on secret redaction. All state stays inside `.mboost/`.<br>
+  <img src="https://img.shields.io/github/last-commit/ojungo69/muse-memory?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/ojungo69/muse-memory?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/ojungo69/muse-memory?style=flat-square" alt="GitHub stars">
+
 ## Agents & Workflows
 
 Agent configurations, orchestration patterns, reusable workflows, and task-specific setups that are tested with Muse Code.
