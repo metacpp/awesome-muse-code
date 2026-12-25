@@ -149,6 +149,12 @@ Model Context Protocol servers with documented Muse Code setup or a particularly
 - [muse-mcp](https://github.com/gustavomunix/muse-mcp) - MCP server (stdio) that lets OpenCode and Claude Code delegate work to the Muse Code CLI via `muse exec`: one-shot turns, session resume, status, and session export, reusing the CLI's own login, model routing, and sandbox instead of API keys.<br>
   <img src="https://img.shields.io/github/last-commit/gustavomunix/muse-mcp?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/gustavomunix/muse-mcp?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/gustavomunix/muse-mcp?style=flat-square" alt="GitHub stars">
 
+- [muse-code-mcp](https://github.com/shippopotamuslabs/muse-code-mcp) - Stdio MCP server that lets any MCP client spawn and drive Muse Code agents on the same machine, speaking MSP (Muse Session Protocol) to a long-lived `muse serve` host with sessions that outlive turns and approvals answered through tools; spawned sessions default to `approval_mode = "yolo"` (`:unrestricted`), so pass `on-request` or `judge` for a gate.<br>
+  <img src="https://img.shields.io/github/last-commit/shippopotamuslabs/muse-code-mcp?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/shippopotamuslabs/muse-code-mcp?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/shippopotamuslabs/muse-code-mcp?style=flat-square" alt="GitHub stars">
+
+- [ProofForge](https://github.com/davidwilliam/proof_forge) - MCP server for Muse Code that repairs financial code against locked Lean 4 specifications: fixes are accepted only when the proof checks across six independent kernels in a fresh sandbox with an axiom audit and property tests, and every verdict is recorded in a re-runnable Proof Passport.<br>
+  <img src="https://img.shields.io/github/last-commit/davidwilliam/proof_forge?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/davidwilliam/proof_forge?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/davidwilliam/proof_forge?style=flat-square" alt="GitHub stars">
+
 ## Agents & Workflows
 
 Agent configurations, orchestration patterns, reusable workflows, and task-specific setups that are tested with Muse Code.
@@ -369,6 +375,9 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 
 - [dsh-agent-delegation](https://github.com/lanbohello163/dsh-agent-delegation) - DeepSeek Harness plugin with a full Muse Code chat page built on the official `@muse-code/sdk` (Muse Session Protocol over `muse serve`): multi-turn sessions with resume, streaming tool cards, approval cards from Muse's available choices, and subscription quota via `readUsage()`, plus a one-shot `muse_delegate` tool; verified on Windows, reusing the local `muse login`.<br>
   <img src="https://img.shields.io/github/last-commit/lanbohello163/dsh-agent-delegation?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/lanbohello163/dsh-agent-delegation?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/lanbohello163/dsh-agent-delegation?style=flat-square" alt="GitHub stars">
+
+- [Musa](https://github.com/vini826/musa) - Portuguese-language Windows GUI for Muse Code (independent, unofficial): per-project conversations, approval prompts, changed-files and terminal panels, voice input, plan mode, worktrees, and an MCP connector for delegating tasks from Claude, driving the official `muse` CLI under the user's own account with the `:ask-me` approval profile.<br>
+  <img src="https://img.shields.io/github/last-commit/vini826/musa?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/vini826/musa?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/vini826/musa?style=flat-square" alt="GitHub stars">
 
 ## SDK & Muse Session Protocol
 
