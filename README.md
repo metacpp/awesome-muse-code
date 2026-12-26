@@ -212,6 +212,9 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 - [Legatus](https://github.com/piyushbodaa/legatus) - Rust CLI orchestrator that splits one order across installed coding-agent CLIs and returns one report, with a first-class Muse Code driver parsing `muse exec --json` MSP NDJSON events; also drives Claude Code, Codex, Grok Build, Antigravity, and Hermes Agent.<br>
   <img src="https://img.shields.io/github/last-commit/piyushbodaa/legatus?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/piyushbodaa/legatus?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/piyushbodaa/legatus?style=flat-square" alt="GitHub stars">
 
+- [daVinci UI](https://github.com/Leo1968/daVinci-ui) - UI designer agent installable into Muse Code (also Claude Code, Codex, Antigravity, Kimi Code, and Qwen Code): picks one of four public design systems (Apple HIG, Material 3, Fluent 2, IBM Carbon), records it as `DESIGN.md`, builds the page, then renders it in a real browser at desktop, tablet, and phone widths and fixes overflow, overlap, and contrast problems it finds.<br>
+  <img src="https://img.shields.io/github/last-commit/Leo1968/daVinci-ui?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/Leo1968/daVinci-ui?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/Leo1968/daVinci-ui?style=flat-square" alt="GitHub stars">
+
 ## Clients & Editor Integrations
 
 Desktop and web clients, editor extensions, ACP adapters, and other interfaces for working with Muse Code outside its default experience.
@@ -378,6 +381,12 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 
 - [Musa](https://github.com/vini826/musa) - Portuguese-language Windows GUI for Muse Code (independent, unofficial): per-project conversations, approval prompts, changed-files and terminal panels, voice input, plan mode, worktrees, and an MCP connector for delegating tasks from Claude, driving the official `muse` CLI under the user's own account with the `:ask-me` approval profile.<br>
   <img src="https://img.shields.io/github/last-commit/vini826/musa?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/vini826/musa?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/vini826/musa?style=flat-square" alt="GitHub stars">
+
+- [Muse for Buzz](https://github.com/mikaelcharbonneau/buzz-muse-plugin) - Buzz Desktop plugin that runs local Meta Muse Code agents over native ACP (`muse acp`, CLI 1.5.5+) under the user's own Muse login, with no third-party ACP adapter or API key: dynamic model and reasoning-effort pickers, Buzz MCP tools, inline images and attachments, session resume, and per-agent approval, sandbox, and contributor-mode controls. Independent community plugin, not affiliated with Meta or Block.<br>
+  <img src="https://img.shields.io/github/last-commit/mikaelcharbonneau/buzz-muse-plugin?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mikaelcharbonneau/buzz-muse-plugin?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mikaelcharbonneau/buzz-muse-plugin?style=flat-square" alt="GitHub stars">
+
+- [Clarim](https://github.com/apollyoncorp/clarim) - macOS voice front end for coding-agent chats already open, including Muse Code: each chat gets a floating face with its own name, photo, and voice; tap it, speak, and the reply is read aloud, with speech-to-text (Whisper) and text-to-speech running locally. Early state, made and tested on one Apple silicon Mac.<br>
+  <img src="https://img.shields.io/github/last-commit/apollyoncorp/clarim?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/apollyoncorp/clarim?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/apollyoncorp/clarim?style=flat-square" alt="GitHub stars">
 
 ## SDK & Muse Session Protocol
 
