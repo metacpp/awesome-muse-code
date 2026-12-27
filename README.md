@@ -130,6 +130,9 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [testing-skills](https://github.com/mbilalbenli/testing-skills) - Four agent skills for running the right tests once (test impact analysis, lean test runs, E2E rules, and a safe local launcher), installable in Muse Code from its own plugin marketplace (`muse plugins install testing@testing-skills`); also targets Claude Code, Codex, OpenCode, and Antigravity.<br>
   <img src="https://img.shields.io/github/last-commit/mbilalbenli/testing-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mbilalbenli/testing-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mbilalbenli/testing-skills?style=flat-square" alt="GitHub stars">
 
+- [AgentCards](https://github.com/mariosakka/agent-cards) - AI agent skill library packaged as two plugins (`repo-engineering` and `study-and-docs`), kept compatible with Claude Code, Copilot CLI, Codex, Gemini CLI, and Muse Code; the Muse plugin and marketplace shapes are experimental and unverified against official docs, installed via Muse's experimental plugin system.<br>
+  <img src="https://img.shields.io/github/last-commit/mariosakka/agent-cards?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mariosakka/agent-cards?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mariosakka/agent-cards?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
@@ -387,6 +390,9 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 
 - [Clarim](https://github.com/apollyoncorp/clarim) - macOS voice front end for coding-agent chats already open, including Muse Code: each chat gets a floating face with its own name, photo, and voice; tap it, speak, and the reply is read aloud, with speech-to-text (Whisper) and text-to-speech running locally. Early state, made and tested on one Apple silicon Mac.<br>
   <img src="https://img.shields.io/github/last-commit/apollyoncorp/clarim?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/apollyoncorp/clarim?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/apollyoncorp/clarim?style=flat-square" alt="GitHub stars">
+
+- [Arbor](https://github.com/michaelnkr808/arbor) - Terminal desk for running several coding agents at once in tmux, including Muse Code alongside Claude Code, Codex, OpenCode, Grok Build, and Antigravity: one list with the agents waiting on you pinned at the top, any agent one key away, and each agent staying its own normal program in its own tmux session. macOS and Linux.<br>
+  <img src="https://img.shields.io/github/last-commit/michaelnkr808/arbor?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/michaelnkr808/arbor?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/michaelnkr808/arbor?style=flat-square" alt="GitHub stars">
 
 ## SDK & Muse Session Protocol
 
