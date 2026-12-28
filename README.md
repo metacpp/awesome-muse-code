@@ -133,6 +133,9 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [AgentCards](https://github.com/mariosakka/agent-cards) - AI agent skill library packaged as two plugins (`repo-engineering` and `study-and-docs`), kept compatible with Claude Code, Copilot CLI, Codex, Gemini CLI, and Muse Code; the Muse plugin and marketplace shapes are experimental and unverified against official docs, installed via Muse's experimental plugin system.<br>
   <img src="https://img.shields.io/github/last-commit/mariosakka/agent-cards?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/mariosakka/agent-cards?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/mariosakka/agent-cards?style=flat-square" alt="GitHub stars">
 
+- [MBBe Agent Skills](https://github.com/MBBe-Software/agent-skills) - Shared skill and plugin collection for Muse Code, Claude Code, Codex, Antigravity, and OpenCode, covering UI/UX review and design, Turkish payment and subscription audits, GitHub maintenance, and progress watching; each plugin ships a native `.muse-plugin/plugin.json` manifest and installs through Muse's plugin marketplace.<br>
+  <img src="https://img.shields.io/github/last-commit/MBBe-Software/agent-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/MBBe-Software/agent-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/MBBe-Software/agent-skills?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
