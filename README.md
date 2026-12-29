@@ -221,6 +221,12 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 - [daVinci UI](https://github.com/Leo1968/daVinci-ui) - UI designer agent installable into Muse Code (also Claude Code, Codex, Antigravity, Kimi Code, and Qwen Code): picks one of four public design systems (Apple HIG, Material 3, Fluent 2, IBM Carbon), records it as `DESIGN.md`, builds the page, then renders it in a real browser at desktop, tablet, and phone widths and fixes overflow, overlap, and contrast problems it finds.<br>
   <img src="https://img.shields.io/github/last-commit/Leo1968/daVinci-ui?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/Leo1968/daVinci-ui?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/Leo1968/daVinci-ui?style=flat-square" alt="GitHub stars">
 
+- [fleet](https://github.com/fitzzz/fleet) - Parallel agent workflow runner for Herdr: your usual agent writes a workflow and Fleet runs Claude Code, Codex, Antigravity CLI, and Muse Code agents in parallel, each in its own live terminal, then brings the results back into the starting conversation. Any of the four can lead a run; Linux with Node.js 22 or later.<br>
+  <img src="https://img.shields.io/github/last-commit/fitzzz/fleet?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/fitzzz/fleet?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/fitzzz/fleet?style=flat-square" alt="GitHub stars">
+
+- [yoke](https://github.com/amenophis1er/yoke) - TypeScript library to run the coding agents already installed on a machine — Claude Code, Codex, OpenCode, and Muse (tested with Muse 1.5.5) — from one import, with a gate function asked before every tool call and each agent working on the user's own sign-in, which yoke never reads. Node 22 or later, macOS and Linux.<br>
+  <img src="https://img.shields.io/github/last-commit/amenophis1er/yoke?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/amenophis1er/yoke?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/amenophis1er/yoke?style=flat-square" alt="GitHub stars">
+
 ## Clients & Editor Integrations
 
 Desktop and web clients, editor extensions, ACP adapters, and other interfaces for working with Muse Code outside its default experience.
@@ -396,6 +402,15 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 
 - [Arbor](https://github.com/michaelnkr808/arbor) - Terminal desk for running several coding agents at once in tmux, including Muse Code alongside Claude Code, Codex, OpenCode, Grok Build, and Antigravity: one list with the agents waiting on you pinned at the top, any agent one key away, and each agent staying its own normal program in its own tmux session. macOS and Linux.<br>
   <img src="https://img.shields.io/github/last-commit/michaelnkr808/arbor?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/michaelnkr808/arbor?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/michaelnkr808/arbor?style=flat-square" alt="GitHub stars">
+
+- [muse-access](https://github.com/sethmhur/muse-access) - Screen-reader-first GTK window for Muse Code: plain-text conversation navigated with the arrow keys and each reply read aloud when it finishes, driving the real `muse` program over ACP (`muse acp`) under your own sign-in so sessions can be resumed in the terminal with `muse resume`. Ships a Nix package and NixOS module.<br>
+  <img src="https://img.shields.io/github/last-commit/sethmhur/muse-access?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/sethmhur/muse-access?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/sethmhur/muse-access?style=flat-square" alt="GitHub stars">
+
+- [MuseBench](https://github.com/FahadArfin/MuseBench) - Native Windows workspace for Muse AI and Muse Code built with Rust, GPUI, and WebView2: project chats, agent activity, diff review, and a searchable extensions catalog covering plugins, skills, connectors, MCP servers, and hooks in one window. Muse Code is installed separately; voice dictation uses a dedicated Meta API key billed apart from Muse Code.<br>
+  <img src="https://img.shields.io/github/last-commit/FahadArfin/MuseBench?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/FahadArfin/MuseBench?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/FahadArfin/MuseBench?style=flat-square" alt="GitHub stars">
+
+- [meu-bot-muse](https://github.com/meu-bot-modulos/meu-bot-muse) - Muse Code module for the meu-bot chat app: runs `muse exec --json` for each message behind a local OpenAI-format endpoint, keeps the app conversation in the same Muse session across model switches, and keeps the Muse sandbox on, never using `--yolo`. Interface in Portuguese.<br>
+  <img src="https://img.shields.io/github/last-commit/meu-bot-modulos/meu-bot-muse?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/meu-bot-modulos/meu-bot-muse?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/meu-bot-modulos/meu-bot-muse?style=flat-square" alt="GitHub stars">
 
 ## SDK & Muse Session Protocol
 
