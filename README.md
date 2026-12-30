@@ -161,6 +161,9 @@ Model Context Protocol servers with documented Muse Code setup or a particularly
 - [ProofForge](https://github.com/davidwilliam/proof_forge) - MCP server for Muse Code that repairs financial code against locked Lean 4 specifications: fixes are accepted only when the proof checks across six independent kernels in a fresh sandbox with an axiom audit and property tests, and every verdict is recorded in a re-runnable Proof Passport.<br>
   <img src="https://img.shields.io/github/last-commit/davidwilliam/proof_forge?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/davidwilliam/proof_forge?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/davidwilliam/proof_forge?style=flat-square" alt="GitHub stars">
 
+- [muse-mcp](https://github.com/gbrielgustavo/muse-mcp) - Minimal local stdio MCP server that lets Antigravity, Claude Code, and Codex delegate tasks to the Muse Code CLI (`muse exec`) through a single `run_muse_task` tool, locked to `muse-ember-1.1` at `max` reasoning effort and returning compact filtered results instead of raw JSONL logs. Wraps the installed, logged-in `muse` CLI; it does not manage Meta credentials.<br>
+  <img src="https://img.shields.io/github/last-commit/gbrielgustavo/muse-mcp?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/stars/gbrielgustavo/muse-mcp?style=flat-square" alt="GitHub stars">
+
 ## Agents & Workflows
 
 Agent configurations, orchestration patterns, reusable workflows, and task-specific setups that are tested with Muse Code.
@@ -226,6 +229,9 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 
 - [yoke](https://github.com/amenophis1er/yoke) - TypeScript library to run the coding agents already installed on a machine — Claude Code, Codex, OpenCode, and Muse (tested with Muse 1.5.5) — from one import, with a gate function asked before every tool call and each agent working on the user's own sign-in, which yoke never reads. Node 22 or later, macOS and Linux.<br>
   <img src="https://img.shields.io/github/last-commit/amenophis1er/yoke?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/amenophis1er/yoke?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/amenophis1er/yoke?style=flat-square" alt="GitHub stars">
+
+- [Nolan Memories](https://github.com/g-battaglia/nolan-memories) - Git-backed Markdown memory shared by Pi, Codex, Claude Code, OpenCode, and Muse Code: one local Rust CLI (`nolan`) with per-project and global notebooks, opt-in switches that start off, and plugins calling `memory_read` / `memory_write` through native tools or local MCP. No server, database, or extra model calls; clones and worktrees with the same Git origin share notes.<br>
+  <img src="https://img.shields.io/github/last-commit/g-battaglia/nolan-memories?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/g-battaglia/nolan-memories?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/g-battaglia/nolan-memories?style=flat-square" alt="GitHub stars">
 
 ## Clients & Editor Integrations
 
