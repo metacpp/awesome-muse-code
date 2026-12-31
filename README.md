@@ -164,6 +164,9 @@ Model Context Protocol servers with documented Muse Code setup or a particularly
 - [muse-mcp](https://github.com/gbrielgustavo/muse-mcp) - Minimal local stdio MCP server that lets Antigravity, Claude Code, and Codex delegate tasks to the Muse Code CLI (`muse exec`) through a single `run_muse_task` tool, locked to `muse-ember-1.1` at `max` reasoning effort and returning compact filtered results instead of raw JSONL logs. Wraps the installed, logged-in `muse` CLI; it does not manage Meta credentials.<br>
   <img src="https://img.shields.io/github/last-commit/gbrielgustavo/muse-mcp?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/stars/gbrielgustavo/muse-mcp?style=flat-square" alt="GitHub stars">
 
+- [ContextGuru](https://github.com/rnair86/ContextGuru) - Local stdio MCP server (.NET tool) that stores short coding-agent handoffs in a shared SQLite file, so a handoff saved in Muse Code can be read back in Claude Code, Codex, Cursor, Antigravity, OpenCode, or Grok Build, and vice versa. Windows, .NET 10, and PowerShell 7.4 or later.<br>
+  <img src="https://img.shields.io/github/last-commit/rnair86/ContextGuru?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/rnair86/ContextGuru?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/rnair86/ContextGuru?style=flat-square" alt="GitHub stars">
+
 ## Agents & Workflows
 
 Agent configurations, orchestration patterns, reusable workflows, and task-specific setups that are tested with Muse Code.
@@ -232,6 +235,15 @@ Agent configurations, orchestration patterns, reusable workflows, and task-speci
 
 - [Nolan Memories](https://github.com/g-battaglia/nolan-memories) - Git-backed Markdown memory shared by Pi, Codex, Claude Code, OpenCode, and Muse Code: one local Rust CLI (`nolan`) with per-project and global notebooks, opt-in switches that start off, and plugins calling `memory_read` / `memory_write` through native tools or local MCP. No server, database, or extra model calls; clones and worktrees with the same Git origin share notes.<br>
   <img src="https://img.shields.io/github/last-commit/g-battaglia/nolan-memories?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/g-battaglia/nolan-memories?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/g-battaglia/nolan-memories?style=flat-square" alt="GitHub stars">
+
+- [agent-hopper](https://github.com/ersankavaf/agent-hopper) - Team runner for the AI subscriptions you already pay for: Claude Code, Codex CLI, Qwen Code, Antigravity CLI, and Muse Code each take a role, think in parallel, and check each other's work, with shared best-practice configuration so it is not set up per CLI. Linux and macOS, no API keys.<br>
+  <img src="https://img.shields.io/github/last-commit/ersankavaf/agent-hopper?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/ersankavaf/agent-hopper?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/ersankavaf/agent-hopper?style=flat-square" alt="GitHub stars">
+
+- [Worker Orchestrator](https://github.com/FelixJiashengFu/worker-orchestrator) - Local desktop app that coordinates 15 coding assistants, including Muse Code, dispatching work by dependency into isolated Git worktrees, tracking progress and usage, and letting you review patches before merging. macOS, Windows, and Linux builds.<br>
+  <img src="https://img.shields.io/github/last-commit/FelixJiashengFu/worker-orchestrator?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/FelixJiashengFu/worker-orchestrator?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/FelixJiashengFu/worker-orchestrator?style=flat-square" alt="GitHub stars">
+
+- [tasukioku](https://github.com/yukihina1587/tasukioku) - Shared memory for AI coding tools across tools and PCs: hooks record each turn in Claude Code, Codex CLI, Antigravity CLI, or Muse Code and hand a short, model-free handoff to the next session, stored in one local file or your own Cloudflare Worker and D1 database. Early; real-conversation recording verified on Windows.<br>
+  <img src="https://img.shields.io/github/last-commit/yukihina1587/tasukioku?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/yukihina1587/tasukioku?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/yukihina1587/tasukioku?style=flat-square" alt="GitHub stars">
 
 ## Clients & Editor Integrations
 
@@ -493,6 +505,12 @@ Status lines, session activity indicators, usage views, and other tools that mak
 - [zoth-autobot](https://github.com/1nc0gn30/zoth-autobot) - Context-window governor that tails Muse Code session logs (`~/.local/share/muse/sessions/.../session.jsonl`) alongside Antigravity and Hermes, then decides when to use, evolve, or withhold a per-project bot; ships a local control surface with Prometheus metrics and a stdio MCP server, zero third-party dependencies.<br>
   <img src="https://img.shields.io/github/last-commit/1nc0gn30/zoth-autobot?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/1nc0gn30/zoth-autobot?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/1nc0gn30/zoth-autobot?style=flat-square" alt="GitHub stars">
 
+- [Bar Tab](https://github.com/aaron-sulbaran/bar-tab) - macOS menu bar app that prints Claude Code, Codex, and Muse Code usage as a receipt: how much is left on each plan (multiple accounts per agent), which agents are working now, and the week's total.<br>
+  <img src="https://img.shields.io/github/last-commit/aaron-sulbaran/bar-tab?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/aaron-sulbaran/bar-tab?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/aaron-sulbaran/bar-tab?style=flat-square" alt="GitHub stars">
+
+- [openchamber-muse-usage](https://github.com/desutha/openchamber-muse-usage) - OpenChamber extension that adds a Muse Code allowance card (current window and 7 days, with reset times) to the Usage panel, read from the official `muse usage --json`; makes no network calls of its own.<br>
+  <img src="https://img.shields.io/github/last-commit/desutha/openchamber-muse-usage?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/desutha/openchamber-muse-usage?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/desutha/openchamber-muse-usage?style=flat-square" alt="GitHub stars">
+
 ### Session Management & Migration
 
 Tools for finding, inspecting, organizing, and moving coding-agent sessions.
@@ -574,6 +592,8 @@ High-quality walkthroughs, reference projects, videos, articles, and starter kit
 
 - [vulcanbench-muse-ember11-traces](https://github.com/morganlinton/vulcanbench-muse-ember11-traces) - Redacted Muse Code session traces from 115 runs of Muse Ember 1.1 on VulcanBench Frontier v4 (23 hard coding tasks, five effort levels): per-call tokens and timing, tool calls, and session outcomes without task content, with canary markers asking that the data stay out of training corpora.<br>
   <img src="https://img.shields.io/github/last-commit/morganlinton/vulcanbench-muse-ember11-traces?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/stars/morganlinton/vulcanbench-muse-ember11-traces?style=flat-square" alt="GitHub stars">
+
+- [Set up Muse Code for agentic development with Power BI Desktop](https://docs.sqlbi.com/ai/tools/muse-code) - SQLBI guide to configuring Muse Code so an agent can read and modify a Power BI semantic model and report open in Power BI Desktop, including the manual skill-copy workaround for the `powerbi-authoring` plugin failing to install in Muse Code 1.5.5. Verified December 2026.
 
 ## Contributing
 
