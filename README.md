@@ -430,6 +430,9 @@ Desktop and web clients, editor extensions, ACP adapters, and other interfaces f
 - [meu-bot-muse](https://github.com/meu-bot-modulos/meu-bot-muse) - Muse Code module for the meu-bot chat app: runs `muse exec --json` for each message behind a local OpenAI-format endpoint, keeps the app conversation in the same Muse session across model switches, and keeps the Muse sandbox on, never using `--yolo`. Interface in Portuguese.<br>
   <img src="https://img.shields.io/github/last-commit/meu-bot-modulos/meu-bot-muse?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/meu-bot-modulos/meu-bot-muse?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/meu-bot-modulos/meu-bot-muse?style=flat-square" alt="GitHub stars">
 
+- [Muse Harness](https://github.com/FelixJiashengFu/muse-harness) - Independent community distribution of DeepSeek Harness for desktop, browser, and terminal: main chat runs Muse Ember 1.1 at Max via `META_API_KEY`, with a built-in Muse Code side panel driving the local `muse serve` session, a shared cross-session spend ledger with caps, and packaged downloads. Unaffiliated with Meta and DeepSeek.<br>
+  <img src="https://img.shields.io/github/last-commit/FelixJiashengFu/muse-harness?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/FelixJiashengFu/muse-harness?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/FelixJiashengFu/muse-harness?style=flat-square" alt="GitHub stars">
+
 ## SDK & Muse Session Protocol
 
 Libraries, protocol tooling, client examples, and integrations built on the [Muse Code SDK](https://github.com/meta-models/muse-code-sdk) or Muse Session Protocol (MSP).
@@ -510,6 +513,9 @@ Status lines, session activity indicators, usage views, and other tools that mak
 
 - [openchamber-muse-usage](https://github.com/desutha/openchamber-muse-usage) - OpenChamber extension that adds a Muse Code allowance card (current window and 7 days, with reset times) to the Usage panel, read from the official `muse usage --json`; makes no network calls of its own.<br>
   <img src="https://img.shields.io/github/last-commit/desutha/openchamber-muse-usage?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/desutha/openchamber-muse-usage?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/desutha/openchamber-muse-usage?style=flat-square" alt="GitHub stars">
+
+- [ai-agent-bell](https://github.com/hemant-rao/ai-agent-bell) - Loud bell that rings when a coding agent finishes, fails, or needs input, wired into Muse Code through its global hooks (`Stop`, `StopFailure`, `Notification`) alongside Claude Code, OpenCode, and Codex CLI. Zero dependencies, no network or telemetry; Windows, macOS, Linux, and WSL.<br>
+  <img src="https://img.shields.io/github/last-commit/hemant-rao/ai-agent-bell?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/hemant-rao/ai-agent-bell?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/hemant-rao/ai-agent-bell?style=flat-square" alt="GitHub stars">
 
 ### Session Management & Migration
 
