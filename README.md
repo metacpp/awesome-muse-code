@@ -136,6 +136,12 @@ Installable Muse Code plugins and plugin collections. Prefer entries with clear 
 - [MBBe Agent Skills](https://github.com/MBBe-Software/agent-skills) - Shared skill and plugin collection for Muse Code, Claude Code, Codex, Antigravity, and OpenCode, covering UI/UX review and design, Turkish payment and subscription audits, GitHub maintenance, and progress watching; each plugin ships a native `.muse-plugin/plugin.json` manifest and installs through Muse's plugin marketplace.<br>
   <img src="https://img.shields.io/github/last-commit/MBBe-Software/agent-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/MBBe-Software/agent-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/MBBe-Software/agent-skills?style=flat-square" alt="GitHub stars">
 
+- [Synthesis Skills](https://github.com/synthesisengineering/synthesis-skills) - One plugin for six agentic harnesses (Claude Code, Codex, Muse, DeepSeek Harness, OpenCode, Antigravity) carrying 75 skills plus a small runtime with lifecycle hooks that guard what agents send, deploy, or delete; installs in Muse Code from its marketplace (`muse plugins install synthesis-skills-core@synthesis-collections`, then `muse plugins approve`).<br>
+  <img src="https://img.shields.io/github/last-commit/synthesisengineering/synthesis-skills?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/synthesisengineering/synthesis-skills?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/synthesisengineering/synthesis-skills?style=flat-square" alt="GitHub stars">
+
+- [antislop](https://github.com/miqdadbadjuber/anti-slop) - Rulebook skills that filter generic AI-generated UI, copy, and code, shipped as standard `SKILL.md` folders for many coding agents with a documented Muse Code plugin route (`muse plugins marketplace add anti-slop miqdadbadjuber/anti-slop`, then `muse plugins install antislop@anti-slop`); approving the plugin enables its contrast MCP server.<br>
+  <img src="https://img.shields.io/github/last-commit/miqdadbadjuber/anti-slop?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/miqdadbadjuber/anti-slop?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/miqdadbadjuber/anti-slop?style=flat-square" alt="GitHub stars">
+
 ## MCP Servers
 
 Model Context Protocol servers with documented Muse Code setup or a particularly strong fit for coding workflows. General-purpose MCP servers should be included only when the Muse-specific integration is clear.
@@ -545,6 +551,9 @@ Sandbox runners, permission and policy tools, audit utilities, and secure deploy
 
 - [muse-ledger](https://github.com/curfew-marathon/muse-ledger) - Checks Muse Code session logs against a least-privilege policy and seals a signed, replayable proof bundle (hash chain plus Ed25519 signature) that anyone can verify offline; can also record a live session through `@muse-code/sdk` with the policy enforced on approvals as they arrive.<br>
   <img src="https://img.shields.io/github/last-commit/curfew-marathon/muse-ledger?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/curfew-marathon/muse-ledger?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/curfew-marathon/muse-ledger?style=flat-square" alt="GitHub stars">
+
+- [vaulted-agent](https://github.com/JacobStephens2/vaulted-agent) - Launcher that gives Muse Code (and Claude Code, Codex, Grok, Kimi Code, Antigravity) real vault credentials from per-agent manifests backed by 1Password, Bitwarden Secrets Manager, pass, or sops; `va muse` starts Muse with the manifest injected while preserving its configured permissions, and native arguments pass through unchanged.<br>
+  <img src="https://img.shields.io/github/last-commit/JacobStephens2/vaulted-agent?style=flat-square" alt="Last commit"> <img src="https://img.shields.io/github/license/JacobStephens2/vaulted-agent?style=flat-square" alt="License"> <img src="https://img.shields.io/github/stars/JacobStephens2/vaulted-agent?style=flat-square" alt="GitHub stars">
 
 ### Packaging & Distribution
 
